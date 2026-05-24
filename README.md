@@ -23,3 +23,8 @@ An AI-powered research assistant built with multi-agent architecture and RAG pip
 
 1. Clone the repo
 2. Create virtual environment
+3. Install dependencies
+4. Create `.env` file with your keys
+5. Run the app
+   ## Architecture
+User Query → Coordinator Agent → Retrieval Agent → Summary Agent → Synthesis Agent → Final Answer
